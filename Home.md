@@ -1,1 +1,1 @@
-Welcome to the Python-Basic wiki!
+Welcome to the wiki!
